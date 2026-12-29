@@ -1,0 +1,40 @@
+{
+  "benchmark": "Synthetic seeded fixture; not real user/client data",
+  "runDate": "2026-12-29T07:24:28.676Z",
+  "seeded": 6,
+  "detected": 6,
+  "tp": 6,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1,
+  "recall": 1,
+  "baseline": {
+    "tested": 12,
+    "ms": 1398,
+    "errors": 0
+  },
+  "incremental": {
+    "tested": 4,
+    "ms": 525,
+    "skipped": 8,
+    "checkReduction": 0.6666666666666667,
+    "unverifiedFailures": 3
+  },
+  "fullRepair": {
+    "tested": 12,
+    "failed": 0,
+    "errors": 0,
+    "resolved": 6
+  },
+  "irys": {
+    "persistent": true,
+    "runDocuments": 3,
+    "status": "connected"
+  },
+  "limitations": [
+    "Single controlled demo, 12 checks, 6 seeded faults; no real-market/generalization claim",
+    "Change selection relies on explicitly declared dependencies; unknown changes trigger full test",
+    "Timing hardware-dependent; compare check count as primary metric",
+    "No autonomous attack testing or unapproved traffic"
+  ]
+}

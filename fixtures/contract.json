@@ -1,0 +1,14 @@
+[
+ {"id":"catalog.status","kind":"api","path":"/api/products","status":200,"json":{"products":"$array","products.0.id":"$number"},"deps":["/api/products"]},
+ {"id":"catalog.price","kind":"api","path":"/api/products","status":200,"json":{"products.0.price":"$number"},"deps":["/api/products"]},
+ {"id":"profile.name","kind":"api","path":"/api/profile","status":200,"json":{"name":"$string"}},
+ {"id":"profile.error","kind":"api","path":"/api/profile/missing","status":404,"json":{"error":"NOT_FOUND"}},
+ {"id":"booking.status","kind":"api","path":"/api/booking","status":200,"json":{"available":"$boolean"}},
+ {"id":"health.status","kind":"api","path":"/api/health","status":200,"json":{"ok":true}},
+ {"id":"home.title","kind":"browser","path":"/","selector":"h1","visible":true,"text":"Explore local finds"},
+ {"id":"home.image","kind":"browser","path":"/","selector":"img[data-product]","visible":true,"imageLoaded":true,"deps":["/api/products","/assets/poster.svg"]},
+ {"id":"catalog.cta","kind":"browser","path":"/catalog","selector":"a[data-book]","visible":true,"href":"/booking","deps":["/api/products"]},
+ {"id":"profile.label","kind":"browser","path":"/profile","selector":"input#account-name","visible":true,"label":"Full name"},
+ {"id":"booking.heading","kind":"browser","path":"/booking","selector":"h1","visible":true,"text":"Book your visit"},
+ {"id":"about.heading","kind":"browser","path":"/about","selector":"h1","visible":true,"text":"About Proof Market"}
+]

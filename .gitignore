@@ -1,0 +1,8 @@
+node_modules/
+.proofqa/
+reports/*
+!reports/.gitkeep
+.env*
+*.log
+
+.blackboard/
