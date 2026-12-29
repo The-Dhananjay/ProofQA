@@ -8,6 +8,6 @@
 
 **Measured demo:** On an original synthetic fixture with 12 checks and six seeded faults, ProofQA detected all six without false positives or execution errors. Targeted product retesting ran four of twelve checks, avoiding eight checks (66.7%) and retaining three unrelated open findings. Full verification after repairs confirmed all six resolved. The same Irys board persisted across three runs and stored three documents. These are scoped synthetic results, not a claim about arbitrary websites.
 
-**GTM:** Publish the repository, reproducible benchmark, screenshots and a short walkthrough. Invite BCA classmates/developers and QA teams to reproduce the checks and file feedback. No fabricated traction. Future scope: OpenAPI import, CI integrations, and verified independent fixtures. 
+**GTM:** Publish the repository, reproducible benchmark, screenshots and a short walkthrough. Invite BCA classmates/developers and QA teams to reproduce the checks and file feedback. No fabricated traction. Future scope: OpenAPI import, CI integrations, and verified independent fixtures.
 
-**Disclosure:** AI assisted implementation and testing. Original demo fixture and assets; no employer/project customer data used. No extra subscription or paid API. No public test server. 
+**Disclosure:** AI assisted implementation and testing. Original demo fixture and assets; no employer/project customer data used. No extra subscription or paid API. No public test server.

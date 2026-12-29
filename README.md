@@ -70,3 +70,5 @@ Target users: solo developers, student teams and small QA teams. Compare this wo
 ## License and credits
 
 ProofQA is an original open-source competition project released under MIT. Irys Blackboard MCP is a separate MIT-licensed upstream dependency by Devansh (2026); see [upstream license](https://github.com/dl1683/irys-stateful-swarms/blob/master/LICENSE). All demonstration content is synthetic and original. Built with Node.js, Playwright and the official Irys-recommended blackboard package. AI assistance was used to develop, review and test the software.
+
+[Watch the real browser walkthrough](docs/media/walkthrough.mp4). It shows the baseline, failed-image evidence, selective retest, final verification and run history.

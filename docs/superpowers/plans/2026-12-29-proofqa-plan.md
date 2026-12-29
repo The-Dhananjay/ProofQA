@@ -1,6 +1,6 @@
 # ProofQA Implementation Plan
 Goal: ship a tested evidence-first local QA workbench with Irys persistent state.
-Architecture: a deterministic check runner emits evidence records, a local state layer tracks fingerprints and history, and a stdio MCP bridge appends evidence to Irys blackboard. A small dashboard invokes the run, incremental retest and benchmark. 
+Architecture: a deterministic check runner emits evidence records, a local state layer tracks fingerprints and history, and a stdio MCP bridge appends evidence to Irys blackboard. A small dashboard invokes the run, incremental retest and benchmark.
 Tech: Node, Playwright, Irys blackboard MCP; avoid a framework or database for MVP. Spec: docs/superpowers/specs/2026-12-29-proofqa-design.md.
 - [ ] Define contract, URL validation, comparison and evidence/state semantics; write unit tests before implementation.
 - [ ] Create original seeded local fixture; implement browser/API runner; test each failure and repair.
